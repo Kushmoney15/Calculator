@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="./calculator.js" defer></script>
+</head>
+<style>
+    input{
+        width: 340px;
+        margin-top: -15px;
+        padding-left: 7px;
+        /* margin-left: 0px; */
+        border-radius: 10px;
+        height: 120px;
+        font-size: 48px;
+        background-color: rgb(60, 60, 60);
+        color: white;
+        border-top: none;
+        border-right: none;
+        border-left: none;
+        margin-top:30px
+    }
+    .cal {
+      border: 1px solid black;
+      width: 350px;
+      height: 570px;
+      padding: 0px;
+      border-radius: 20px;
+      margin-left: 190px;
+      background-color: lightblue;
+    }
+    button{
+        border-radius: 50%;
+        width: 80px;
+        height: 80px;
+        background-color: rgb(60, 60, 60);
+        color: white;
+    }
+    .butt{
+        margin-left: 10px;
+
+    }
+    .blue{
+        background-color: darkorange;
+    }
+</style>
+<body>
+    <div class="cal">
+    <p> <input type="text" name="" id="displayVal"></p>
+    <div class="butt">
+        <p>
+        <button onclick="showVal('1')">1</button>
+        <button onclick="showVal('2')">2</button>
+        <button onclick="showVal('3')">3</button>
+        <button  class="blue" onclick="showVal('4')">4</button>
+       </p>
+       <p>
+        <button onclick="showVal('5')">5</button>
+        <button onclick="showVal('6')">6</button>
+        <button onclick="showVal('7')">7</button>
+        <button class="blue"  onclick="showVal('8')">8</button>
+       </p>
+        <p>
+        <button onclick="showVal('9')">9</button>
+        <button onclick="showVal('0')">0</button>
+        <button onclick="showVal('*')">*</button>
+        <button class="blue"  onclick="showVal('/')">/</button>
+        </p>
+        <p>
+        <button onclick="showVal('+')">+</button>
+        <button onclick="showVal('-')">-</button>
+        <button onclick="clearInp()">Clear</button>
+        <button class="blue" onclick="calculateVal(document.getElementById('displayVal').value)">=</button>
+        </p>
+      </div>
+        
+    </div>
+</body>
+</html>
